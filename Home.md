@@ -15,6 +15,12 @@
 ## d. Descripción de las estructuras de datos desarrolladas.
 
 ***
+
+## e. Descripción detallada de los algoritmos desarrollados.
+
+***
+
+***
 ## f. Implementaciones externas
 
 ***
