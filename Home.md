@@ -16,14 +16,34 @@ En este modo el circuito debe ser representado en tiempo de ejecución como un g
 ***
 ## b. Diagrama de clases
 
-***
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/Circuit%20Designer.png)
+
 ## c. Diagrama de arquitectura en formato JPEG o PNG.
 
 ***
 
 ## d. Descripción de las estructuras de datos desarrolladas.
 
-***
+### d.1 Grafos
+#### Definición
+Los grafos es una estructura de datos que son utilizados para estudiar las relaciones entre diferentes tipos de información, estos tienen distintas aplicaciones en muchas áreas de nuestra vida, por ejemplo en sociología, geografía, psicología, ingenierías y por supuesto en programación. 
+
+#### Composición
+En cuanto a su composición un grafo en su totalidad es un par ordenado compuesto por vértices (v) y aristas (e); donde en la gran mayoría de los casos los vértices son de cuantificación finita. El número de vértices que componen al grafo, son las que conocemos como orden. Existe también el concepto de grado que se corresponde al número de arcos al que pertenecen de forma externa y en cuanto a las aristas también conseguimos el concepto de bucle que no es más que una arista relacionada de diversas formas con el mismo nodo.
+
+#### Tipos
+##### * Dirigido: Consta de un conjunto de vértices y aristas donde cada arista se asocia de forma unidireccional a través de una flecha con otro.
+##### * No dirigido: Constan un conjunto de vértices que están conectados a un conjunto de aristas de forma no direccional.
+
+
+#### Aplicación en Circuit Designer 
+Para el proyecto, se utiliza un grafo no dirigido para modelar un circuito electrónico compuesto de fuentes y resistencias. De esta forma se obtiene una conexión entre todos los componentes que conforman el circuito a través de los nodos y los arcos. 
+
+Para esto el paquete grafo contiene la clase _**Node**_, donde se encuentra todos los atributos  (nombre, valor, arcos, posición, rotación y tipo) que debe contener los nodos del grafo, que en este caso corresponden a nodos de batería y de resistencia.
+
+![](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BTree(InsertNonFull).PNG)
+
+Además de los distintos métodos para definir el nombre, el valor, las distintas operaciones de inserción y borrado de arcos y nodos.
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 
