@@ -20,6 +20,8 @@ En este modo el circuito debe ser representado en tiempo de ejecución como un g
 
 ## c. Diagrama de arquitectura en formato JPEG o PNG.
 
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/Diagrama%20de%20arquitectura.png)
+
 ***
 
 ## d. Descripción de las estructuras de datos desarrolladas.
