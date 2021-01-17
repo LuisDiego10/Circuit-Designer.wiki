@@ -57,8 +57,12 @@ Además de los distintos métodos para definir el nombre, el valor, las distinta
 ### GitHub
 Github es un sistema de gestión de proyectos y control de versiones de código, una plataforma de red social diseñada para desarrolladores. Permite la contribución de un proyecto entre diferentes personas al mismo tiempo al poder modificar, quitar, agregar líneas de código simultáneamente. Se utiliza en este proyecto para planificar y realizar un seguimiento del trabajo, además que permite el trabajo en conjunto de una manera realmente sencilla y cómoda.
 
+### Lucidchard
+Lucidchart es una herramienta de diagramación que permite colaborar en tiempo real, además de crear diagramas de flujo, organigramas, esquemas de sitios web, diseños UML, mapas mentales, entre otras muchas otras funciones de una manera fácil de comprender y de crear. En esta ocasión, se utilizó para crear los diagramas de clases basados en UML y para la creación del diagrama de arquitectura.
+
 ***
 
 ## g. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la sugerencia de cómo gestionarlos en el futuro.
+Gracias a este proyecto se superaron diversos retos y obstáculos que se interpusieron en el camino, como la disposición de tiempo en un lapso muy reducido, por lo cual se trabajó durante parte de las semanas no lectivas. Asimismo, gracias a la implementación de Tkinter dentro del proyecto, se logra una mejor implementación de múltiples ventanas las cuales facilitan una mejor dinámica para la asignación de valores de los componentes. 
 
 ***
