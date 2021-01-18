@@ -58,18 +58,42 @@ Además en el proyecto se encuentra la clase principal del grafo donde se encuen
 ## e. Descripción detallada de los algoritmos desarrollados.
 
 ### e1. Algoritmos de ordenamiento
-Los algoritmos de ordenamiento, nos permiten ordenar la información de distinta forma. Existen distintas formas para 
+Los algoritmos de ordenamiento, nos permiten ordenar la información de distinta forma. Existen distintas formas para realizar esta tarea, y cada una presenta distintas características, ventajas y desventajas. En Circuit Designer se utilizan dos de estos para ordenar de forma ascendente y descendente el nombre de las resistencias.  
 
 #### Quicksort
+Es un algoritmo de ordenamiento rápido utilizado en Circuit Designer como ordenamiento descendente
+##### Descripción
+* Elegir un elemento del conjunto de elementos a ordenar, al que llamaremos pivote.
+* Resituar los demás elementos de la lista a cada lado del pivote, de manera que a un lado queden todos los menores que él, y al otro los mayores. Los elementos iguales al pivote pueden ser colocados tanto a su derecha como a su izquierda, dependiendo de la implementación deseada. En este momento, el pivote ocupa exactamente el lugar que le corresponderá en la lista ordenada.
+* La lista queda separada en dos sublistas, una formada por los elementos a la izquierda del pivote, y otra por los elementos a su derecha.
+* Repetir este proceso de forma recursiva para cada sublista mientras éstas contengan más de un elemento. Una vez terminado este proceso todos los elementos estarán ordenados.
+Como se puede suponer, la eficiencia del algoritmo depende de la posición en la que termine el pivote elegido.
 
+* En el mejor caso, el pivote termina en el centro de la lista, dividiéndola en dos sublistas de igual tamaño. En este caso, el orden de complejidad del algoritmo es \Omega(n·log n).
+* En el peor caso, el pivote termina en un extremo de la lista. El orden de complejidad del algoritmo es entonces de O(n²). El peor caso dependerá de la implementación del algoritmo, aunque habitualmente ocurre en listas que se encuentran ordenadas, o casi ordenadas. Pero principalmente depende del pivote, si por ejemplo el algoritmo implementado toma como pivote siempre el primer elemento del array, y el array que le pasamos está ordenado, siempre va a generar a su izquierda un array vacío, lo que es ineficiente.
+* En el caso promedio, el orden es O(n·log n).
+
+No es extraño, pues, que la mayoría de optimizaciones que se aplican al algoritmo se centren en la elección del pivote.
 
 #### Mergesort
+Es un algoritmo de ordenamiento externo estable basado en la técnica divide y vencerás. Es de complejidad O(n log n) utilizado en Circuit Designer como ordenamiento ascendente
+
+##### Descripción  
+Conceptualmente, el ordenamiento por mezcla funciona de la siguiente manera:
+
+* Si la longitud de la lista es 0 o 1, entonces ya está ordenada. En otro caso:
+* Dividir la lista desordenada en dos sublistas de aproximadamente la mitad del tamaño.
+* Ordenar cada sublista recursivamente aplicando el ordenamiento por mezcla.
+* Mezclar las dos sublistas en una sola lista ordenada.
+El ordenamiento por mezcla incorpora dos ideas principales para mejorar su tiempo de ejecución:
+
+* Una lista pequeña necesitará menos pasos para ordenarse que una lista grande.
+* Se necesitan menos pasos para construir una lista ordenada a partir de dos listas también ordenadas, que a partir de dos listas desordenadas. Por ejemplo, sólo será necesario entrelazar cada lista una vez que están ordenadas
+
+### e2. Dijkstra 
 
 
-### Dijkstra 
-
-
-### Exportar e Importar el grafo
+### e3. Exportar e Importar el grafo
 
 
 ## f. Implementaciones externas
