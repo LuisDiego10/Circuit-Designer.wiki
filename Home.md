@@ -43,9 +43,11 @@ Para el proyecto, se utiliza un grafo no dirigido para modelar un circuito elect
 
 Para esto el paquete grafo contiene la clase _**Node**_, donde se encuentra todos los atributos  (nombre, valor, arcos, posición, rotación y tipo) que debe contener los nodos del grafo, que en este caso corresponden a nodos de batería y de resistencia.
 
-![](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BTree(InsertNonFull).PNG)
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/ClassNode.PNG)
 
 Además de los distintos métodos para definir el nombre, el valor, las distintas operaciones de inserción y borrado de arcos y nodos.
+
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/ClassNode2.PNG)
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 
