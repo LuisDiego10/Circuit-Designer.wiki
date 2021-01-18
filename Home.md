@@ -104,6 +104,19 @@ La idea subyacente en este algoritmo consiste en ir explorando todos los caminos
 
 ### e3. Exportar e Importar el grafo
 
+### e4. Interfaz gráfica
+La interfaz gráfica fue realizada mediante dos módulos de python para este fin como lo son Tkinter y Pygame.
+
+#### Pygame
+Pygame es un conjunto de módulos de Python, que permite la creación de videojuegos en dos dimensiones de una manera sencilla. Orientado al manejo de sprites, y se puede prototipar y desarrollar rápidamente. También se puede utilizar para crear programas multimedia o interfaces gráficas de usuario.
+
+En Circuit Designer este es utilizado para realizar la representación del grafo de la siguiente forma:
+![](fs)
+
+#### Tkinter
+Es una librería que proporciona a las aplicaciones  de Python una interfaz de usuario fácil de programar. Además es un conjunto de herramientas GUI de Tcl/Tk (Tcl: Tool Command Language), proporcionando una amplia gama de usos, incluyendo aplicaciones web, de escritorio, redes, administración, pruebas y muchos más.
+En Circuit Designer es utilizado para realizar el menú de modificaciones de baterías y resistencias. Como se muestra a continuación:
+![](dfv)
 
 ## f. Implementaciones externas
 
