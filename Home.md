@@ -57,9 +57,21 @@ Además en el proyecto se encuentra la clase principal del grafo donde se encuen
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 
-***
+### e1. Algoritmos de ordenamiento
+Los algoritmos de ordenamiento, nos permiten ordenar la información de distinta forma. Existen distintas formas para 
 
-***
+#### Quicksort
+
+
+#### Mergesort
+
+
+### Dijkstra 
+
+
+### Exportar e Importar el grafo
+
+
 ## f. Implementaciones externas
 
 ### GitHub
