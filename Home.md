@@ -49,6 +49,12 @@ Además de los distintos métodos para definir el nombre, el valor, las distinta
 
 ![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/ClassNode2.PNG)
 
+Además en el proyecto se encuentra la clase principal del grafo donde se encuentran todos los atributos y métodos necesarios para mantener actualizado el modelo eléctrico completo con sus inserciones, eliminaciones y sus algoritmos de ordenamiento y otros. 
+
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/ClassGraph.PNG)
+
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/ClassGraph2.PNG)
+
 ## e. Descripción detallada de los algoritmos desarrollados.
 
 ***
