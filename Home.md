@@ -75,6 +75,8 @@ Como se puede suponer, la eficiencia del algoritmo depende de la posición en la
 
 No es extraño, pues, que la mayoría de optimizaciones que se aplican al algoritmo se centren en la elección del pivote.
 
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/Quicksort.PNG)
+
 #### Mergesort
 Es un algoritmo de ordenamiento externo estable basado en la técnica divide y vencerás. Es de complejidad O(n log n) utilizado en Circuit Designer como ordenamiento ascendente
 
@@ -90,8 +92,15 @@ El ordenamiento por mezcla incorpora dos ideas principales para mejorar su tiemp
 * Una lista pequeña necesitará menos pasos para ordenarse que una lista grande.
 * Se necesitan menos pasos para construir una lista ordenada a partir de dos listas también ordenadas, que a partir de dos listas desordenadas. Por ejemplo, sólo será necesario entrelazar cada lista una vez que están ordenadas
 
-### e2. Dijkstra 
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/Mergesort.PNG)
 
+### e2. Dijkstra 
+El algoritmo Dijkstra es un algoritmo utilizado para determinar el camino más corto en un grafo, desde un vértice, hasta los demás vértices.  En Circuit Designer Dijkstra es utilizado para mostrar el camino de menor y mayor tensión.
+
+##### Descripción:
+La idea subyacente en este algoritmo consiste en ir explorando todos los caminos más cortos que parten del vértice origen y que llevan a todos los demás vértices; cuando se obtiene el camino más corto desde el vértice origen hasta el resto de los vértices que componen el grafo, el algoritmo se detiene. Se trata de una especialización de la búsqueda de costo uniforme y, como tal, no funciona en grafos con aristas de coste negativo (al elegir siempre el nodo con distancia menor, pueden quedar excluidos de la búsqueda nodos que en próximas iteraciones bajarían el costo general del camino al pasar por una arista con costo negativo).
+ 
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/Dijkstra.PNG)
 
 ### e3. Exportar e Importar el grafo
 
