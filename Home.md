@@ -103,6 +103,17 @@ La idea subyacente en este algoritmo consiste en ir explorando todos los caminos
 ![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/Dijkstra.PNG)
 
 ### e3. Exportar e Importar el grafo
+Para la Exportacion e Importacion del grafo se hace uso de una combinatoria de Json junto con especificaciones determinadas por el grupo.
+
+#### Json
+Json es un estandar para la representacion de clases. Este se basa en describir como texto por medio de una serie de reglas. Esto permite que cualquier objeto pueda ser transformado a Json rapidamente y viceversa ya que independientemente del lenguaje se usaran siempre las mismas reglas.
+
+En Circuit Designer Json es usado para guardar el estado de actual de los nodos y cargarlos de nuevo al sistema.
+
+
+El estandar Json se usa para guardar la informacion de cada nodo y de la matriz de adyacencia del grafo. Esto se escribe en un archivo en el que se decidio usar el sufijo .graph. Dentro de este archivo se guardan solo los datos necesarios para reconstruir el grafo, esto se hace creando una copia de cada nodo con la informacion necesaria y guardando el json de ese objeto. Dentro del archivo .graph a los nodos se les agregar una demarcacion que corresponde a un "@" al inicio de la linea.
+
+Esta demarcacion es utilizada al momento de cargar el .graph para evitar que una modificacion erronea del archivo resulte en un error. La carga del .graph en el programa se realiza por medio de json y utilizando la matriz de adyacencia para recrear las conexiones entre nodos.
 
 ### e4. Interfaz gráfica
 La interfaz gráfica fue realizada mediante dos módulos de python para este fin como lo son Tkinter y Pygame.
