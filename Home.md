@@ -110,10 +110,12 @@ Json es un estandar para la representacion de clases. Este se basa en describir 
 
 En Circuit Designer Json es usado para guardar el estado de actual de los nodos y cargarlos de nuevo al sistema.
 
-
+#### Adaptaciones y archivo
 El estandar Json se usa para guardar la informacion de cada nodo y de la matriz de adyacencia del grafo. Esto se escribe en un archivo en el que se decidio usar el sufijo .graph. Dentro de este archivo se guardan solo los datos necesarios para reconstruir el grafo, esto se hace creando una copia de cada nodo con la informacion necesaria y guardando el json de ese objeto. Dentro del archivo .graph a los nodos se les agregar una demarcacion que corresponde a un "@" al inicio de la linea.
 
 Esta demarcacion es utilizada al momento de cargar el .graph para evitar que una modificacion erronea del archivo resulte en un error. La carga del .graph en el programa se realiza por medio de json y utilizando la matriz de adyacencia para recrear las conexiones entre nodos.
+
+![](https://github.com/LuisDiego10/Circuit-Designer/blob/main/Wiki/Export.PNG)
 
 ### e4. Interfaz gráfica
 La interfaz gráfica fue realizada mediante dos módulos de python para este fin como lo son Tkinter y Pygame.
