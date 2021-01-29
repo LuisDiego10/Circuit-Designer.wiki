@@ -134,4 +134,8 @@ Lucidchart es una herramienta de diagramación que permite colaborar en tiempo r
 ## g. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la sugerencia de cómo gestionarlos en el futuro.
 Gracias a este proyecto se superaron diversos retos y obstáculos que se interpusieron en el camino, como la disposición de tiempo en un lapso muy reducido, por lo cual se trabajó durante parte de las semanas no lectivas. Asimismo, gracias a la implementación de Tkinter dentro del proyecto, se logra una mejor implementación de múltiples ventanas las cuales facilitan una mejor dinámica para la asignación de valores de los componentes. 
 
+La adición de explorar y aprender acerca de los componentes eléctricos le puso un extra de dificultad, sin embargo fue muy beneficioso para aprender temas relacionados con futuros cursos a llevar. Estos temas nos ayudan a enriquecer nuestro conocimiento para llevarlos consigo a cursos relacionados con electrónica y comprender un poco mejor sobre su funcionamiento.
+
+Este proyecto es muy interesante, tanto por la parte programada con su parte electrónica, se aprende por las dos partes información valiosa para futuros cursos, y porque no, para la vida. La organización y disposición de los integrantes, incluso en su tiempo libre, fue fundamental para la creación y planificación del trabajo. Esto refleja una gran cualidad por parte de los 3, ya que se sacrificó su tiempo libre para planear y ejecutar de la manera más efectiva la ejecución y finalización del programa.
+
 ***
